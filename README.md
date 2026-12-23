@@ -12,7 +12,7 @@ no build step, no webfonts. Served by GitHub Pages from `main` (custom domain in
 | `js/site.js` | Plays each demo video only while it is on screen; shows the poster and controls instead for visitors who prefer reduced motion. |
 | `media/` | Demo recordings (WebM first, MP4 fallback, JPG poster) and the PlanDrop icon. |
 | `documents/JoseFlores.pdf` | Resume linked from the intro. |
-| `medtracker/` | MedTracker, a standalone app. |
+| `medtracker/` | Redirects to MedTracker at https://medtracker.floreshq.com. The app has its own repository. |
 | `plandrop/` | PlanDrop privacy policy and terms pages. |
 | `sw.js` | Retired service worker. It clears the caches registered by a July 2026 redesign and unregisters itself. Safe to delete after early 2027. |
 
